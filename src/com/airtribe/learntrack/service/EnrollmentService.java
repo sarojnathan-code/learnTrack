@@ -40,8 +40,7 @@ private ArrayList<Enrollment> enrollments = new ArrayList<Enrollment>();
 			Enrollment enrollment = (Enrollment) iterator.next();
 			if(enrollment.getStudentId() == studentId) {
 				System.out.println(enrollment.toString());
-			}
-		    
+			} 
 		}
 	}
 	

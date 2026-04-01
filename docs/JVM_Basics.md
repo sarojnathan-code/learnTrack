@@ -17,12 +17,17 @@ It ensures platform independence, allowing the same program to run on different 
 Bytecode is verified by the JVM for security before execution.
 It supports efficient execution through interpretation and JIT (Just-In-Time) compilation.
 
-What does “write once, run anywhere” mean 
-
 Source Code: The programmer writes code in a high-level language (Java).
 Compilation: The Java compiler (javac) converts the source code into bytecode (.class file).
 Execution by JVM: The JVM loads and executes the byte code using an interpreter and Just-In-Time (JIT) compiler.
 Byte code acts as a bridge between the compiler and the JVM, making Java platform-independent.
+
+
+What does “write once, run anywhere” mean 
+
+It signifies that a Java program can be written (coded) on one type of system (e.g., Windows, macOS, or Linux), compiled into an intermediate format called bytecode, and then executed on any other device or operating system that has a compatible Java Virtual Machine (JVM) installed, all without needing to modify or recompile the code for each specific platform.
+
+
 
 
 

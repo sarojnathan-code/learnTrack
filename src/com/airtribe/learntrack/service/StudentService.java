@@ -50,6 +50,22 @@ public class StudentService {
 		}
 	}
 	
+	public void searchStudentById(String email) throws EntityNotFoundException {
+		Iterator iterator = students.iterator();
+		Student returnStudent = null;
+		while(iterator.hasNext()){
+			Student student = (Student) iterator.next();
+			if(email == student.getEmail()) {
+				returnStudent = student;
+			}
+		}
+		if(returnStudent == null) {
+			throw new EntityNotFoundException("Invalid Student emailId");
+		}else {
+		System.out.println(returnStudent.toString());
+		}
+	}
+	
 	public void deactivateStudent(int id) {
 		Iterator iterator = students.iterator();
 		Student returnStudent = null;
