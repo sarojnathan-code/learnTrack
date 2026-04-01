@@ -49,7 +49,7 @@ private ArrayList<Enrollment> enrollments = new ArrayList<Enrollment>();
 		Iterator iterator = enrollments.iterator();
 		while(iterator.hasNext()){
 			Enrollment enrollment = (Enrollment) iterator.next();
-			if(enrollment.getStudentId() == enrollmentId) {
+			if(enrollment.getId() == enrollmentId) {
 				enrollment.setStatus(status);
 			}else {
 				throw new EntityNotFoundException("Invalid Student ID");
