@@ -5,6 +5,7 @@ import java.util.Iterator;
 
 import com.airtribe.learntrack.entity.Enrollment;
 import com.airtribe.learntrack.enums.EnrollmentStatus;
+import com.airtribe.learntrack.exception.EntityNotFoundException;
 
 public class EnrollmentService {
 	
@@ -44,12 +45,14 @@ private ArrayList<Enrollment> enrollments = new ArrayList<Enrollment>();
 		}
 	}
 	
-	public void updateEnrollmentStatus(int enrollmentId, EnrollmentStatus status) {
+	public void updateEnrollmentStatus(int enrollmentId, EnrollmentStatus status) throws EntityNotFoundException {
 		Iterator iterator = enrollments.iterator();
 		while(iterator.hasNext()){
 			Enrollment enrollment = (Enrollment) iterator.next();
 			if(enrollment.getStudentId() == enrollmentId) {
 				enrollment.setStatus(status);
+			}else {
+				throw new EntityNotFoundException("Invalid Student ID");
 			}
 		    
 		}
